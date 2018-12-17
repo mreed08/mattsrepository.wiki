@@ -1,0 +1,1 @@
+directions for setup can be found in demo/src/main/resources/Barista Coding Challenge.docx
